@@ -1,35 +1,158 @@
-<img src="./assets/banner.png" width="100%" alt="Ali Bin Saadan — Software Developer &amp; Graphic Designer based in Aden, Yemen">
+<div align="center">
 
-<p align="center">
-  <a href="https://www.instagram.com/ali_it_71/"><img src="./assets/instagram.svg" width="110" alt="Instagram @ali_it_71"></a>
-  <a href="https://www.tiktok.com/@byalisaadan"><img src="./assets/tiktok.svg" width="88" alt="TikTok @byalisaadan"></a>
-  <a href="mailto:alifadlalisalehsaadan@gmail.com"><img src="./assets/email.svg" width="84" alt="Email Ali"></a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=200&section=header&text=Ali%20Saadan&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Student%20%7C%20Developer%20%7C%20Designer&descAlignY=58&descSize=18" />
+
+<a href="https://github.com/AliFadlSaadan">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Software+Developer;UI%2FUX+Designer;Front-End+Developer;Graphic+Designer;Always+Learning+New+Things" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=AliFadlSaadan&label=Profile%20Views&color=0284c7&style=flat-square" />
+
+</div>
+
+## 👨‍💻 About Me
+
+Hi, I'm **Ali Saadan**, a senior Information Technology student at the University of Science and Technology in Aden, Yemen.
+
+I enjoy bringing ideas to life through software development and visual design. My interests range from building desktop applications and responsive websites to creating intuitive user interfaces and visual identities.
+
+I believe that good software should be both functional and visually appealing.
+
+- 🎓 Senior Information Technology student — Class of 2027
+- 💻 Interested in Software Development and Database Management
+- 🎨 Passionate about UI/UX and Graphic Design
+- 🌱 Currently improving my skills in C#, .NET and Web Development
+- 🧠 Exploring Artificial Intelligence and Algorithms
+- 📍 Based in Aden, Yemen
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,python,html,css,js&theme=dark" />
 </p>
 
-I'm **Ali**, a final-year IT student at the University of Science and Technology in Aden. I build desktop apps in C#, design web interfaces, and create visual identities.
+### Frameworks & Databases
 
-I like working on the small decisions that make an interface easier to use. When a mechanic saves a service order, what should stay on screen? When someone books an appointment, how do they know it went through?
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" />
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+</p>
 
-## Selected projects
+### Design & Multimedia
 
-| Project | What I worked on |
-| :--- | :--- |
-| **RAWAFID** | Mapped how teachers, parents, and school staff handle assignments, leave requests, and bus allocations using UML diagrams. |
-| **Vehicle Service Center** | Built a Windows Forms app to connect customers, vehicles, and mechanics with service orders and repair costs. |
-| **Online Store** | Designed a responsive shopping experience from category filters and product listings through cart review and checkout. |
-| **Passport Appointments** | Designed a booking flow with input validation, available time slots, and a confirmation receipt. |
-| **Delivery Route Finder** | Used A* in Python to find the lowest-cost route and show the path on a road network with NetworkX and Matplotlib. |
+<p>
+  <img src="https://skillicons.dev/icons?i=ps,ai,pr&theme=dark" />
+</p>
 
-## My toolkit
+### Development Tools
 
-<img src="./assets/tools.svg" width="450" alt="C#, .NET, SQL Server, Python, Photoshop, Illustrator, Premiere Pro">
+<p>
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,windows&theme=dark" />
+</p>
 
-**Development** · C#, .NET, Windows Forms, SQL Server, Python  
-**Design** · UI wireframes, responsive layouts, brand identity, video editing
+---
 
-## Education
+## 🚀 Featured Projects
 
-**BSc in Information Technology** · University of Science and Technology, Aden · Expected 2027  
-**English Language Diploma** · MALIE American Modern Institute · Two-year program
+### 🏫 RAWAFID — School Management System
 
-[Explore my repositories →](https://github.com/AliFadlSaadan?tab=repositories) · [View my GitHub activity →](https://github.com/AliFadlSaadan#year-list-container)
+A comprehensive school management project designed to simplify educational and administrative processes, improve communication, and support student management.
+
+`System Analysis` `UML` `Database Design` `UI/UX`
+
+### 🛒 E-Commerce Web Application
+
+A responsive online shopping website featuring product catalogs, category filtering, shopping cart management, and an intuitive checkout experience.
+
+`Web Development` `Responsive Design` `UI/UX`
+
+### 📅 Passport Appointment Booking System
+
+A web-based appointment booking system designed to simplify scheduling, reduce waiting times, and improve accessibility to public services.
+
+`Web Application` `System Design` `UI/UX`
+
+### 🚗 Vehicle Service Center Management System
+
+A desktop application for managing customers, vehicles, mechanics, maintenance orders, and service costs.
+
+`C#` `Windows Forms` `SQL Server`
+
+### 📦 Delivery Route Finder
+
+An intelligent route-finding application that uses the A* search algorithm to determine the lowest-cost delivery route and visualize the results.
+
+`Python` `A* Algorithm` `NetworkX` `Matplotlib`
+
+---
+
+## 🎓 Education & Certifications
+
+- **Bachelor of Science in Information Technology**
+  - University of Science and Technology, Aden
+  - Expected Graduation: 2027
+
+- **English Language Diploma**
+  - MALIE American Modern Institute
+  - Two-Year Academic Program
+
+- **International Computer Driving Licence (ICDL)**
+  - Certified
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AliFadlSaadan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliFadlSaadan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AliFadlSaadan&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+
+</div>
+
+---
+
+## 🎯 Current Goals
+
+- Strengthen my knowledge of software engineering principles.
+- Build practical and maintainable software applications.
+- Improve my front-end and back-end development skills.
+- Create meaningful and user-friendly digital experiences.
+- Contribute to open-source projects.
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/AliFadlSaadan">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### "Good design makes technology easier to use."
+
+**Thank you for visiting my profile!**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,100:0F172A&height=120&section=footer" />
+
+</div>
