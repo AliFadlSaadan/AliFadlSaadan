@@ -123,17 +123,7 @@ An intelligent route-finding application that uses the A* search algorithm to de
 
 </div>
 
----
 
-## 🎯 Current Goals
-
-- Strengthen my knowledge of software engineering principles.
-- Build practical and maintainable software applications.
-- Improve my front-end and back-end development skills.
-- Create meaningful and user-friendly digital experiences.
-- Contribute to open-source projects.
-
----
 
 ## 🤝 Connect With Me
 
